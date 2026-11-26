@@ -44,6 +44,6 @@ python3 tools/make_anagrams.py     # data/anagrams.json (about 40 s)
 ## Data sources
 
 - Countries and capitals: [mledoze/countries](https://github.com/mledoze/countries) (ODbL)
-- Capital coordinates and map shapes: [Natural Earth](https://www.naturalearthdata.com/) (public domain), via [world-atlas](https://github.com/topojson/world-atlas)
+- Capital coordinates and map shapes: [Natural Earth](https://www.naturalearthdata.com/) (public domain), via [world-atlas](https://github.com/topojson/world-atlas). Natural Earth draws Crimea as part of Russia; `data/countries-50m.json` is patched so Crimea belongs to Ukraine. Reapply that fix if you replace the file.
 - Word frequencies for anagrams: [wordfreq](https://github.com/rspeer/wordfreq)
 - Map rendering: [d3-geo](https://github.com/d3/d3-geo) and [topojson-client](https://github.com/topojson/topojson-client), in `vendor/`
